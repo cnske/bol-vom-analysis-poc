@@ -1,1 +1,0 @@
-Current climate at Ljungby A (63510).    Annual precipitation: 527.5 mm.        Annual average temperature: 8.14 °C.
