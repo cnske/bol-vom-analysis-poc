@@ -21,7 +21,16 @@ BOL_Site_Lake = "https://meta.fieldsites.se/resources/sites/bolmen-lake"
 BOL_Site_Catch = "https://meta.fieldsites.se/resources/sites/bolmen-catchment-forest"
 
 # Define dir where files should be stored and create if not exist
-out_dir = Path(os.getenv('OUT_DIR'))
+def find_project_root(marker="README.md"):
+    """Walks up parent directories until it finds the project root marker."""
+    current = Path.cwd().resolve()
+    for parent in [current] + list(current.parents):
+        if (parent / marker).exists():
+            return parent
+    return current
+
+root_dir = find_project_root()
+out_dir = root_dir / 'data'
 out_dir.mkdir(parents=True, exist_ok=True)
 
 
