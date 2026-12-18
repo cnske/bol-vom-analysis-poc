@@ -7,11 +7,12 @@ lightbox: true
 
 According to the Köppen-Geiger climate classification Bolmen is located in the warm-summer humid continental climate zone (Dfb)  [@Jerue]. 
 
-:::{style="width: 95%; margin:0 auto;"}
+
 :::{#fig-bol-meteo-avg-vs-current}
-![](../../fig/svg/bol/MET_climate_BOL_63510.svg)
-{{< include ../../fig/captions/MET_climate_BOL_63510_caption.md >}}
-:::
+```{=html}
+<iframe src="../../fig/html/MET_BOL.html" width="100%" height="500px"></iframe> 
+```
+{{< include ../../fig/captions/MET_BOL_caption.md >}}
 :::
 
 ## Statistics
