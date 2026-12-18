@@ -25,40 +25,40 @@ The current sampling for the epilimnion consist of analysis of the absorbance at
 
 :::{#fig-bol-profileNW_TW}
 ```{=html}
-<iframe src="../../fig/html/WQ_profile- Bolmen - Subbasin North-west_TW.html" width="100%" height="500px"></iframe> 
+<iframe src="../../fig/html/WQ_profile-BOL_BS-NW_TW.html" width="100%" height="500px"></iframe> 
 ```
-{{< include ../../fig/captions/WQ_profile- Bolmen - Subbasin North-west_TW_caption.md >}}
+{{< include ../../fig/captions/WQ_profile-BOL_BS-NW_TW_caption.md >}}
 
 :::
 
 :::{#fig-bol-profileNE_TW}
 ```{=html}
-<iframe src="../../fig/html/WQ_profile- Bolmen - Subbasin North-east_TW.html" width="100%" height="500px"></iframe> 
+<iframe src="../../fig/html/WQ_profile-BOL_BS-NW_TW.html" width="100%" height="500px"></iframe> 
 ```
-{{< include ../../fig/captions/WQ_profile- Bolmen - Subbasin North-east_TW_caption.md >}}
+{{< include ../../fig/captions/WQ_profile-BOL_BS-NW_TW_caption.md >}}
 
 :::
 
 :::{#fig-bol-profileW_TW}
 ```{=html}
-<iframe src="../../fig/html/WQ_profile- Bolmen - Subbasin West_TW.html" width="100%" height="500px"></iframe> 
+<iframe src="../../fig/html/WQ_profile-BOL_BS-W_TW.html" width="100%" height="500px"></iframe> 
 ```
-{{< include ../../fig/captions/WQ_profile- Bolmen - Subbasin West_TW_caption.md >}}
+{{< include ../../fig/captions/WQ_profile-BOL_BS-W_TW_caption.md >}}
 :::
 
 :::{#fig-bol-profileE_TW}
 ```{=html}
-<iframe src="../../fig/html/WQ_profile- Bolmen - Subbasin East_TW.html" width="100%" height="500px"></iframe> 
+<iframe src="../../fig/html/WQ_profile-BOL_BS-E_TW.html" width="100%" height="500px"></iframe> 
 ```
-{{< include ../../fig/captions/WQ_profile- Bolmen - Subbasin East_TW_caption.md >}}
+{{< include ../../fig/captions/WQ_profile-BOL_BS-E_TW_caption.md >}}
 
 :::
 
 :::{#fig-bol-profileS_TW}
 ```{=html}
-<iframe src="../../fig/html/WQ_profile- Bolmen - Subbasin South_TW.html" width="100%" height="500px"></iframe> 
+<iframe src="../../fig/html/WQ_profile-BOL_BS-S_TW.html" width="100%" height="500px"></iframe> 
 ```
-{{< include ../../fig/captions/WQ_profile- Bolmen - Subbasin South_TW_caption.md >}}
+{{< include ../../fig/captions/WQ_profile-BOL_BS-S_TW_caption.md >}}
 
 :::
 
